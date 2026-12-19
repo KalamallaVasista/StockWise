@@ -1,3 +1,15 @@
+
+## Dashboard Screenshots
+
+### Power BI Interactive Dashboard
+
+![StockWise Power BI Dashboard](screenshots/StockWise_PowerBI_Dashboard.png)
+
+### Excel Executive Dashboard
+
+![StockWise Excel Dashboard](screenshots/StockWise_Excel_Dashboard.png)
+
+
 # StockWise — Inventory & Supply Chain Intelligence
 
 An end-to-end data analytics portfolio project focused on inventory monitoring, product sales analysis, warehouse performance and replenishment risk.
