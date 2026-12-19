@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+~$*
+
+# ML experiment files
+mlruns/
+mlflow.db
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Exclude unrelated local tooling
+.github/
